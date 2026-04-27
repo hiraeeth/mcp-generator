@@ -1,0 +1,10 @@
+target/
+build/
+*.cpp
+*.txt
+*.tsrg
+*.srg
+*.hpp
+*.csv
+*.exe
+

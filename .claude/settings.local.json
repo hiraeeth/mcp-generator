@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cargo build *)",
+      "Bash(cargo run *)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(grep \"-> bum$\\\\|-> bum:\" client_mappings.txt)",
+      "Bash(awk 'NR>=78683 && NR<=79500' client_mappings.txt)",
+      "Bash(awk 'NR==1{n=NR} /m_157125_/{print NR; exit}' joined.tsrg)",
+      "Bash(./target/release/mcp-generator.exe)"
+    ]
+  }
+}

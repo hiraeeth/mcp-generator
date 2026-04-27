@@ -1,0 +1,4 @@
+{
+    "namespace_style": "c++17",
+    "generate_class_hpp": true
+}
